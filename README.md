@@ -28,9 +28,7 @@
 
 ## 🖼️ 界面示意
 
-![脱敏后的界面示意](assets/example-redacted.png)
-
-图片由原截图经 AI 脱敏重绘，仅供界面示意；其中模型对身份或能力的自述不能作为学校官方信息或功能验收依据。
+![界面示意](assets/example-redacted.png)
 
 ## 🚀 准备与使用
 
